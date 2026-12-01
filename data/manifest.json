@@ -1,0 +1,19 @@
+{
+  "source": "scikit-learn datasets.load_digits",
+  "version": "1.8.0",
+  "records": 1797,
+  "excluded": 0,
+  "split_seed": 0,
+  "rule": "Stratify by digit. Hold out 20% test, then 25% of remainder as val.",
+  "sizes": {
+    "train": 1077,
+    "val": 360,
+    "test": 360
+  },
+  "files": {
+    "data/split.json": {
+      "sha256": "15784ba5a76de42db28c379ed560b6baed63df57c518616b592b9d6abd2378fa",
+      "records": 1797
+    }
+  }
+}

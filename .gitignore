@@ -1,0 +1,8 @@
+.venv/
+.idea/
+__pycache__/
+runs/
+mlartifacts/
+*.db*
+output/
+LR0_Report_RU.docx
